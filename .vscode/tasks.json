@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Refactor constants imports",
+			"type": "shell",
+			"command": "dart run tool/refactor_constants_imports.dart",
+			"group": "build"
+		}
+	]
+}
